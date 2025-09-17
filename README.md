@@ -1,0 +1,2 @@
+# cosmicgate.ai
+CosmicGATE Website
